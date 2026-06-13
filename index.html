@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feria de Turismo Francés</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Encabezado principal de la página -->
+    <header>
+        <h1>Conoce Francia sin viajar</h1>
+        <p>Descubre la elegancia y el encanto de Francia, un país lleno de historia, arte, gastronomía y paisajes increíbles. Recorre sus ciudades emblemáticas, conoce su cultura única y déjate inspirar por la belleza que convierte a Francia en uno de los destinos más admirados del mundo.</p>
+        
+        </header>
+        <!-- Menú de navegación (Se añade el enlace a Opiniones) -->
+
+        <nav class="menu">
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#destinos">Destinos</a></li>
+        <li><a href="#ofertas">Ofertas</a></li>
+        <li><a href="#experiencias">Experiencias</a></li>
+        <li><a href="#opiniones">Opiniones</a></li>
+    </ul>
+</nav>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección: Inicio -->
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>¡Bienvenido a nuestra página sobre Francia! Aquí podrás descubrir sus destinos más increíbles, conocer su cultura, historia y gastronomía, y explorar todo lo que hace de Francia uno de los lugares más fascinantes y visitados del mundo.</p>
+            
+            <!-- Imagen de bienvenida -->
+            <figure>
+                <img src="img/paris.jpg" alt="Vista panorámica de la Torre Eiffel y el río Sena en París" loading="lazy">
+                <figcaption>La mágica e icónica Torre Eiffel, París.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Sección: Destinos -->
+        <section id="destinos">
+            <h2>Destinos</h2>
+            <p>Explora los destinos más fascinantes de Francia y descubre ciudades llenas de historia, monumentos impresionantes, paisajes románticos y experiencias inolvidables. Desde sus famosas calles y museos hasta sus encantadores pueblos y maravillas naturales, cada rincón de Francia tiene algo especial para ofrecerte.</p>
+            
+            <!-- Imagen de destinos -->
+            <figure>
+                <img src="img/provenza.jpg" alt="Campos de lavanda florecidos en la región de Provenza" loading="lazy">
+                <figcaption>Los espectaculares campos de lavanda en Provenza.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Sección: Ofertas -->
+        <section id="ofertas">
+            <h2>Ofertas</h2>
+            <p>¡Aprovecha nuestras increíbles ofertas y descubre Francia al mejor precio! Encuentra promociones especiales en destinos turísticos, paquetes de viaje y experiencias únicas para vivir la magia, cultura y belleza de Francia sin gastar de más.</p>
+            
+            <!-- Imagen de ofertas -->
+            <figure>
+                <img src="img/pueblo.jpg" alt="Calle peatonal histórica y decorada en un pueblo francés" loading="lazy">
+                <figcaption>Paquetes exclusivos para recorrer los pueblos más encantadores.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Sección: Experiencias -->
+        <section id="experiencias">
+            <h2>Experiencias</h2>
+            <p>Sumérgete en la auténtica vida francesa. Disfruta de una cata de vinos en Burdeos, aprende alta cocina en Lyon, o simplemente relájate en un café parisino viendo la vida pasar. Tu aventura ideal te está esperando.</p>
+            
+            <!-- Imagen de experiencias -->
+            <figure>
+                <img src="img/experiencias.jpg" alt="Mesa de un café parisino al aire libre con croissants y café" loading="lazy">
+                <figcaption>Disfruta de la mundialmente famosa gastronomía y cultura del café.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Sección: Opiniones (Nueva sección con formulario) -->
+        <section id="opiniones">
+            <h2>Cuéntanos tu opinión</h2>
+            <p>¿Has visitado Francia o sueñas con ir pronto? Comparte tu experiencia o tus expectativas con nosotros.</p>
+            
+            <form action="#" method="POST">
+                <div>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Jane Doe" required>
+                </div>
+                
+                <div>
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div>
+                    <label for="opinion">Tu opinión sobre Francia:</label>
+                    <textarea id="opinion" name="opinion" rows="5" placeholder="Escribe aquí tus comentarios, lugares favoritos o dudas..." required></textarea>
+                </div>
+
+                <button type="submit">Enviar opinión</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 Turismo Francés. Todos los derechos reservados.</p>
+    </footer>
+</body>
+
+</html>
